@@ -15,6 +15,7 @@ scandi
 -[Kaush Mendonca](https://github.com/slowanimals)
 -[Vukkem Bhuvaneshwar](https://github.com/bhuvanvjak)
 -[Jenil Macwan](https://github.com/JenilMacwan)
+- [hamidreza-hezari](https://github.com/hamidreza-hezari)
 -[Lovish Manchanda](https://github.com/lovishmanchanda)
 -[Yash Lund](https://github.com/yashlund05)
 [anwarhaq07](https://github.com/anwarhaq07)
